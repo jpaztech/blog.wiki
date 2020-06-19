@@ -14,6 +14,6 @@
 5. ステージングする: `git add *`
 6. コミットする: `git commit -m "add article/create-test-article"`
 7. プッシュする: `git push origin article/create-test-article`
-8. `jpaztech/blog` の `preview` にこれをマージ (プルリク) を投げる
-9. [preview ページ](https://jpaztechblogstorage.z11.web.core.windows.net/preview/) を見て動作チェックする。問題が見つかれば手順 4 からやり直して修正する。
-10. preview ページで問題がなければ `jpaztech/blog` の `master` ブランチにプルリクを投げる。サイト管理者によるマージを待つ。
+8. `jpaztech/blog` の `preview` にマージする
+9. [preview ページ](https://jpaztechblogstorage.z11.web.core.windows.net/preview/) を見て動作チェックする。問題が見つかれば手順 4 からやり直して修正する
+10. preview ページで問題がなければ `jpaztech/blog` の `master` ブランチにプルリクを投げる。サイト管理者によるマージを待つ
